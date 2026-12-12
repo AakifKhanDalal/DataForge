@@ -1,0 +1,6 @@
+customer_id,full_name,email,phone,signup_date,annual_spend
+101,  Alice Johnson ,alice@example.com,+14155550101,2025-01-14,4200.50
+102,Bob Smith,invalid-email-address,+14155550102,2025/02/20,1850.00
+103,Charlie Brown,charlie@domain.org,12345,2025-03-05,9100.75
+101,  Alice Johnson ,alice@example.com,+14155550101,2025-01-14,4200.50
+104,Diana Prince,,+442079460958,2025-04-11,

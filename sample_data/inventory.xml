@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inventory>
+  <item sku="SKU-01">
+    <name>Industrial Sensor</name>
+    <stock>140</stock>
+    <unit_price>49.99</unit_price>
+  </item>
+  <item sku="SKU-02">
+    <name>Gateway Router</name>
+    <stock>32</stock>
+    <unit_price>199.00</unit_price>
+  </item>
+</inventory>

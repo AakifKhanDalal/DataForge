@@ -1,0 +1,7 @@
+{
+  "records": [
+    {"order_id": "ORD-1001", "customer_id": 101, "amount": 250.00, "currency": "USD", "status": "completed"},
+    {"order_id": "ORD-1002", "customer_id": 102, "amount": -45.00, "currency": "USD", "status": "completed"},
+    {"order_id": "ORD-1003", "customer_id": 103, "amount": 890.25, "currency": "EUR", "status": "pending"}
+  ]
+}
